@@ -1,3 +1,3 @@
-See configuration for BioCollect on Ecodata
-See HUB configuration
-See PROJECT configuration
+* See configuration for BioCollect on Ecodata
+* See HUB configuration
+* See PROJECT configuration
