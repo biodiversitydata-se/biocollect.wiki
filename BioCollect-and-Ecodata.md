@@ -9,11 +9,10 @@ Ticking the boxes for “Supports sites” and “Supports photo points” will 
 2. Create an activity form, eg. a survey.
 The previous step creates an empty JSON form template that can be edited in EDIT ACTIVITY FORM TEMPLATES. The template has a “modelName” key with a value corresponding to the name defined in the previous step. This document defines what data types can be used, what fields are available and how they are displayed. See examples in /ecodata/models. It has two arrays: data model and view model. The field ‘name’ defined in data model corresponds to the ‘source’ in view model. 
 In order for an Output to be converted successfully into one or more Records, the following rules MUST be met:
- * <ol>
- *     <li>The Output metadata (i.e. the dataModel.json file) must have '"record": true' at the top level
- *     <li>Each dataModel item must have a dataType defined (this includes columns within a list model)
- *     <li>Each dataModel that needs to be mapped to a Darwin Core field must have '"dwcAttribute": "[attribute name]"' defined
- * </ol>
+
+ * The Output metadata (i.e. the dataModel.json file) must have '"record": true' at the top level
+ * Each dataModel item must have a dataType defined (this includes columns within a list model)
+ * Each dataModel that needs to be mapped to a Darwin Core field must have '"dwcAttribute": "[attribute name]"' defined
 
 
 Click on the green “save” button and then the “Publish form” button.
